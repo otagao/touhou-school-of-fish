@@ -34,8 +34,7 @@ updates:
       # 開発ツール
       dev-tools:
         patterns:
-          - "license-checker"
-          - "generate-license-file"
+          - "license-sentinel"
 
   # GitHub Actionsの更新
   - package-ecosystem: "github-actions"
