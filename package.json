@@ -16,7 +16,7 @@
   "author": "otagao",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^45.5.0",
+    "electron": "^45.6.1",
     "electron-builder": "27.0.0-alpha.17",
     "license-sentinel": "^1.1.0"
   },
