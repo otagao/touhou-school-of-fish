@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "howler": "^2.2.4",
-    "papaparse": "^5.7.1"
+    "papaparse": "^5.7.2"
   },
   "overrides": {
     "node-gyp": {
